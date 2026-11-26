@@ -265,8 +265,13 @@
         "summary": "**Jorrvaskr** is an ancient mead hall in the Skyrim city of Whiterun. The longhouse was originally constructed from the hull of the Jorrvaskr, one of the longships used by the Five Hundred Companions to cross the Sea of Ghosts from Atmora. The ship's band decided to settle at the site of the ancient Skyforge, and the city of Whiterun subsequently grew around the mead hall.",
         "placement": "horizontal"
     },
-    "sky-forge": {
-
+    "skyforge": {
+        "link": "https://en.uesp.net/wiki/Lore:Skyforge",
+        "img": "/images/previews/preview-skyforge.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-place-Skyforge.jpg",
+        "imageLicense": "by-sa",
+        "summary": "The **Skyforge** is an ancient forge built into the base of a bird statue atop a hill overlooking the plains of Whiterun Hold in Skyrim. It predates the city of Whiterun, which was built around it. The forge is known for producing Skyforge Steel, the highest quality steel in all of Tamriel. It is said that a blade forged in its fires can cut through sinew as if it were parchment. Some steel weapons created at the forge are known to be imbued with lightning. It is said that the souls of ancient Nordic heroes are what give Skyforge Steel its strength. The Companions traditionally hold funeral pyres on the forge; following the funeral of a great hero, the Skyforge has been known to \"awaken\" and allow high quality metal to be forged, equivalent to that produced by the ancient Nords.",
+        "placement": "horizontal"
     },
     "brotherhood-sanctuary-skyrim": {
 
@@ -383,10 +388,18 @@
         "placement": "vertical"
     },
     "silver-hand": {
-
+        "link": "https://en.uesp.net/wiki/Lore:Silver_Hand",
+        "img": "/images/previews/preview-silver-hand-sword.png",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-icon-weapon-SilverSword.png",
+        "summary": "The **Silver Hand** were a group of werewolf hunters in Skyrim circa 4E 201. They were enemies of the Companions, as they were aware that the mercenary group's elite inner circle were lycanthropes. Hunters affiliated with the Silver Hand were known to brandish silver swords and sought to rid Skyrim of werewolves. The group was wiped out by the Companions, in retaliation for an assault on Jorrvaskr in which the Silver Hand had managed to kill the harbinger Kodlak Whitemane and steal all but one of the Companion's pieces of Wuuthrad.",
+        "placement": "vertical"
     },
     "penitus": {
-
+        "link": "https://en.uesp.net/wiki/Lore:Penitus_Oculatus",
+        "img": "/images/previews/preview-penitus-oculatus.png",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-PenitusOculatusEmblam.jpg",
+        "summary": "**Penitus Oculatus** means \"The Inner Eyes.\" As their name suggests, they are the eyes, the sword, and the shield of the Mede Dynasty. They seemingly took up the duties of the Imperial Order of Blades and Imperial Guard after the fall of the Septim Dynasty.",
+        "placement": "vertical"
     },
 
 
@@ -684,10 +697,20 @@
         "placement": "vertical"
     },
     "farkas": {
-
+        "link": "https://en.uesp.net/wiki/Skyrim:Farkas",
+        "img": "/images/previews/preview-farkas.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-npc-Farkas.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Farkas** is a Nord and member of the Companions. While, as his twin brother Vilkas puts it, \"his brains are not his strong suit\", Farkas is respected as a skilled warrior. He and Vilkas belong to the Companions' inner circle and, as such, are both werewolves.",
+        "placement": "vertical"
     },
     "grelod-the-kind": {
-
+        "link": "",
+        "img": "",
+        "imageSource": "",
+        "imageLicense": "by-sa",
+        "summary": "",
+        "placement": ""
     },
     "vittoria-vici": {
 
