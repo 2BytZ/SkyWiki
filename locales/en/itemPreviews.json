@@ -79,6 +79,14 @@
             ],
             "baseDamage": 25,
             "description": "\"**Ysgramor's Axe**\", better known as ***Wuuthrad***, meaning \"Storm's Tears\" in the language of Atmora, was the legendary battleaxe wielded by Ysgramor during his conquest of Skyrim in the late Merethic Era..."
+        },
+
+
+        "uncommon-taste": {
+            "title": "Uncommon Taste by The Gourmet",
+            "link": "https://en.uesp.net/wiki/Lore:Uncommon_Taste",
+            "img": "",
+            "description": "A cook book containing recipes of a Breton origin"
         }
     }
 }

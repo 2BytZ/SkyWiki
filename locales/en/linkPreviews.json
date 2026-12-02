@@ -274,31 +274,100 @@
         "placement": "horizontal"
     },
     "brotherhood-sanctuary-skyrim": {
-
+        "link": "https://en.uesp.net/wiki/Skyrim:Dark_Brotherhood_Sanctuary",
+        "img": "/images/previews/preview-brotherhood-sanctuary.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-place-Dark_Brotherhood_Sanctuary.jpg",
+        "imageLicense": "by-sa",
+        "summary": "The **Dark Brotherhood Sanctuary** was the location housing the Dark Brotherhood and its members in secret. The sanctuary was located west of Falkreath and the door is hidden beneath the road just west of Falkreath. Entry is only granted to those who know its codeword. The sanctuary was later destroyed by the Penitus Oculatus and the Dark Brotherhood was seemingly destroyed for good.",
+        "placement": "horizontal"
     },
     "honorhall": {
-
+        "link": "https://en.uesp.net/wiki/Skyrim:Honorhall_Orphanage",
+        "img": "/images/previews/preview-honorhall.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-place-Honorhall_Orphanage.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Honorhall Orphanage** is the orphanage located in the southern part of Riften. It houses four orphans and was previously run by Grelod the Kind with the help of her assistant, Constance Michel. The children sleep together in a shared dormitory with a fireplace, which opens onto an enclosed yard outside. The rest of the building holds a reception room at the entrance, a dining room with long tables where the children eat, a small bedroom for Constance, and a well-stocked storeroom.",
+        "placement": "horizontal"
     },
     "abandoned-shack": {
-
+        "link": "https://en.uesp.net/wiki/Skyrim:Abandoned_Shack",
+        "img": "/images/previews/preview-abandoned-shack-interior.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-interior-Abandoned_Shack.jpg",
+        "imageLicense": "by-sa",
+        "summary": "The **Abandoned Shack** in Hjaalmarch is located a short 10-minutes' walk east of Solitude. Both the interior and exterior is dishevelled and remnants of blood can be found strewn about on the walls and floor. The previous owner of the shack is unknown and how long it has been abondoned for is not confirmed.",
+        "placement": "horizontal"
     },
     "iron-breaker-mine": {
-
+        "link": "https://en.uesp.net/wiki/Skyrim:Iron-Breaker_Mine",
+        "img": "/images/previews/preview-iron-breaker-mine.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-place-Iron-Breaker_Mine.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Iron-Breaker Mine** is a small iron mine located in eastern Dawnstar. It is owned by Beitild and has 4 mining workers, Karl, Irgnir, Gjakm, and Bodil, as well as Beitild herself. Beitild is described by workers as \"stern and overbearing.\"",
+        "placement": "horizontal"
     },
     "anga's-mill": {
-
+        "link": "https://en.uesp.net/wiki/Skyrim:Anga%27s_Mill",
+        "img": "/images/previews/preview-angas-mill.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-place-Anga%27s_Mill.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Anga's Mill** is a small wood mill built along the north bank of the River Yorgrim, west of Windhelm. It consists of two houses and a sawmill. The mill is owned by Aeri, a Nord woman who inherited the sawmill from her father who died in the Great War. A short distance along the western road is the camp where Ennodius Papius lives.",
+        "placement": "horizontal"
     },
     "hall-of-the-dead": {
-
+        "link": "https://en.uesp.net/wiki/Lore:Death/Nord#Nord_Funerary_Customs",
+        "img": "/images/previews/preview-hall-of-the-dead-Whiterun.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-place-Hall_of_the_Dead_(Whiterun).jpg",
+        "imageLicense": "by-sa",
+        "summary": "Most Nord cities have a **Hall of the Dead**, the way the Nords call their mausoleums, and where bodies are interred, overseen by a Priest of Orkey or Arkay, depending on the era, who ensures that corpses are properly consecrated and cared for. Priests are trained to prepare and inter the corpses of the dead and to learn the proper burial rituals and prayers, sometimes, since they were children. A Priest of Arkay in Skyrim is usually entrusted with a ceremonial dagger once they've completed their training, given by the head priest who sanctified the ritual. Ceremonial daggers and other tools were used by the Nords of old to embalm the bodies, a practice forgotten by the Fourth Era.",
+        "placement": "horizontal"
     },
     "castle-dour": {
-
+        "link": "https://en.uesp.net/wiki/Skyrim:Castle_Dour",
+        "img": "/images/previews/preview-castle-dour.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-place-Castle_Dour.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Castle Dour** is a fortress in Solitude that serves as the headquarters of the Imperial Legion in Skyrim, where General Tullius and his officers direct the war against the Stormcloaks from the castle's war room. Separated from the rest of the city by high stone walls, it also holds the Emperor's Tower, which houses the Emperor's quarters during his visits to Skyrim, as well as Solitude's main jail, a dungeon below the castle where those convicted of crimes in Haafingar serve their sentences. The castle courtyard is used for training the city guard and connects to the Temple of the Divines and the Thalmor's headquarters in the city. Inside, the castle holds the war room, General Tullius's quarters, and barracks with a kitchen and storeroom for the guards.",
+        "placement": "horizontal"
     },
     "temple-of-the-divines": {
-
+        "link": "https://en.uesp.net/wiki/Skyrim:Temple_of_the_Divines",
+        "img": "/images/previews/preview-temple-of-the-divines-interior.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-interior-Temple_of_the_Divines.jpg",
+        "imageLicense": "by-sa",
+        "summary": "The **Temple of the Divines** is the main temple of Solitude and Skyrim, housing shrines to the Eight Divines. Its main chamber holds the eight shrines in individual alcoves at the far end, with rows of benches facing them. The alcove where Talos's shrine stood is empty because worship of Talos is banned under the White-Gold Concordat.",
+        "placement": "horizontal"
     },
     "dragon-bridge": {
-
+        "link": "https://en.uesp.net/wiki/Lore:Dragon_Bridge",
+        "img": "/images/previews/preview-dragon-bridge.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-place-Dragon_Bridge_02.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Dragon Bridge** is a lumber town located along the Karth River in the region of Haafingar, within the province of Skyrim. It is found down the road from Solitude. Dragon Bridge acquires its name from the eponymous Dragon Bridge, an ancient and ornate bridge decorated with dragon figureheads. The bridge, which predates the settlement by untold years, spans the Karth River, connecting the town to the main road through Hjaalmarch. Some scholars believe the two dragon skulls on the bridge are actually petrified skulls of dragons due to the difference in stonework detail between the bridge's stone and the skulls, while other scholars deride this as \"poetic nonsense\".",
+        "placement": "horizontal"
+    },
+    "nightgate-inn": {
+        "link": "https://en.uesp.net/wiki/Skyrim:Nightgate_Inn",
+        "img": "/images/previews/preview-nightgate-inn.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-place-Nightgate_Inn.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Nightgate Inn** is an inn in the Pale owned by Hadring, located along the main road between Dawnstar and Windhelm. According to Hadring, the inn was built by his great-grandfather. It is known for its isolation: alongside the inn is a small lake with a sheltered pier, and the cold weather and frozen lake give it a bleak setting. Like many other inns, it consists of a huge taproom with a fireplace in the center and the counter at the opposite end of the room from the entrance, where Hadring tends the counter, buying and selling food and drinks, and renting out rooms.",
+        "placement": "horizontal"
+    },
+    "understone-keep": {
+        "link": "https://en.uesp.net/wiki/Skyrim:Understone_Keep",
+        "img": "/images/previews/preview-understone-keep.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-interior-Understone_Keep.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Understone Keep** is an ancient Dwemer keep built into the mountainside of Markarth, serving as the palace of the Jarl of Markarth. Its entrance resembles a cave before opening up into the Jarl's palace, which holds the Jarl's seat of power, the Mournful Throne, along with the Jarl's quarters, a war room, a kitchen, living quarters, the Jarl's personal blacksmith, and an excavation base. The keep also gives access to the Dwemer Museum and Calcelmo's Laboratory, as well as the ruins of Nchuand-Zel, and has a door to the city's Hall of the Dead. In 4E 201 the keep was home to Jarl Igmund, who sided with the Imperial Legion, together with his steward Raerek and his housecarl Faleen.",
+        "placement": "horizontal"
+    },
+    "the-katariah": {
+        "link": "https://en.uesp.net/wiki/File:SR-place-The_Katariah.jpg",
+        "img": "/images/previews/preview-the-Katariah.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-place-The_Katariah.jpg",
+        "imageLicense": "by-sa",
+        "summary": "The **Katariah** is the Emperor's personal transport vessel, used by Emperor Titus Mede II during his visit to Skyrim. In 4E 201 it lay anchored off the coast near Solitude at the mouth of the Karth River, guarded by Penitus Oculatus agents patrolling its decks. The ship carries a forecastle with an elven maiden figurehead, and on its upper deck stand the ship's wheel and the Emperor's throne.",
+        "placement": "horizontal"
     },
     
 
@@ -441,7 +510,18 @@
         "placement": "vertical"
     },
     "khajiit": {
-
+        "link": "https://en.uesp.net/wiki/Lore:Khajiit",
+        "img": "/images/previews/preview-khajiit.png",
+        "imageSource": "https://en.uesp.net/wiki/File:LO-race-Khajiit.png",
+        "summary": "**Khajiit** (from Ta'agra, meaning *desert-dweller*) are cat-like people who come from Elsweyr, known for high intelligence and agility. These traits make them very good thieves and acrobats, but Khajiit are also fearsome warriors. They are rarely known to be mages. Khajiit mostly stay on land, but piracy and Skooma trade does draw some to work as sailors. The foreign appearance and behavior of Khajiit make them common targets of racial discrimination, being given the names **cat people**, **cat-people**, **Catfolk** and **Cat-Men**, by foreigners, which the Khajiit don't take lightly.",
+        "placement": "vertical"
+    },
+    "orc": {
+        "link": "https://en.uesp.net/wiki/Lore:Orc",
+        "img": "/images/previews/preview-orc.png",
+        "imageSource": "https://en.uesp.net/wiki/File:LO-race-Orsimer.png",
+        "summary": "**Orcs**, also called **Orsimer** (*Aldmeris*: *Cursed* or *Pariah Folk*) in ancient times (as well as in modern times by followers of Trinimac), and **Ornim** in their native tongue, are the people of the Wrothgarian Mountains, Dragontail Mountains, Valenwood, Skyrim, northern Morrowind, and Orsinium (literally translated as \"Orc-Town\"). They are noted for their unshakable courage in war and their unflinching endurance of hardships. Orcs are often considered Mer and have elven blood, but are sometimes grouped into Beastfolk, specifically Goblin-ken. Some people in High Rock refer to Orcish men as \"stallion Orcs\" and Orcish women as \"mare Orcs\" (who are described as being \"seldom weaker\" than stallion Orcs).",
+        "placement": "vertical"
     },
 
     
@@ -491,7 +571,12 @@
         "placement": "horizontal"
     },
     "arkay": {
-
+        "link": "https://en.uesp.net/wiki/Lore:Arkay",
+        "img": "/images/previews/preview-Arkay-glass-painting.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:OB-Window-Arkay.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Arkay** (or **Ark'ay**), known as the God of life and death, is a member of the Divines, and also a popular god in other cultures. Arkay is often more important in those cultures where his father, Akatosh, is either less related to time or where his time aspects are difficult to comprehend by the layman. He is the god of burials and funeral rites, and is generally associated with cyclical occasions, such as the passing of the seasons or life and death.",
+        "placement": "vertical"
     },
     "ysolda": {
         "link": "https://en.uesp.net/wiki/Skyrim:Ysolda",
@@ -705,51 +790,129 @@
         "placement": "vertical"
     },
     "grelod-the-kind": {
-        "link": "",
-        "img": "",
-        "imageSource": "",
+        "link": "https://en.uesp.net/wiki/Skyrim:Grelod_the_Kind",
+        "img": "/images/previews/preview-grelod",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-npc-Grelod_the_Kind.jpg",
         "imageLicense": "by-sa",
-        "summary": "",
-        "placement": ""
+        "summary": "**Grelod the Kind** is the elderly sadistic headmistress of the Honorhall Orphanage in Riften. She beats the children and refuses to allow their adoption. ",
+        "placement": "vertical"
     },
     "vittoria-vici": {
-
+        "link": "https://en.uesp.net/wiki/Skyrim:Vittoria_Vici",
+        "img": "/images/previews/preview-vittoria-vici.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-npc-Vittoria_Vici.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Vittoria Vici** was an Imperial noble and first cousin of Emperor Titus Mede II. She held a prominent position as a merchant in the East Empire Company charged with overseeing their business holdings in Solitude, a position she was quick to defend against accusations of nepotism. In 4E 201, she was engaged to Asgeir Snow-Shod, whose family had connections to the Stormcloaks, and their marriage was seen as a step towards reconciliation. The Dark Brotherhood was reportedly planning to assassinate Vici at her own wedding, but whether their plans succeeded is unknown.",
+        "placement": "vertical"
     },
     "aventus-aretino": {
-
+        "link": "https://en.uesp.net/wiki/Skyrim:Aventus_Aretino",
+        "img": "/images/previews/preview-aventus.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-npc-Aventus_Aretino.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Aventus Aretino** is a Nord child located in the Aretino Residence in Windhelm. He escaped from Honorhall Orphanage in Riften, where he ended up after his mother, Naalia Aretino, died from sickness during the winter, and he now seeks revenge on the owner of the orphanage, Grelod the Kind, for mistreatment of orphans.",
+        "placement": "vertical"
     },
     "constance-michel": {
-
+        "link": "https://en.uesp.net/wiki/Skyrim:Constance_Michel",
+        "img": "/images/previews/preview-michel.jpg",
+        "imageSource": "https://images.uesp.net/archive/c/c9/20120114225615%21SR-npc-Constance_Michel.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Constance Michel** is an Imperial citizen who works at Honorhall Orphanage in Riften. While the previous orphanage leader Grelod the Kind mistreated the children with beatings and verbal abuse, Constance is entirely different and takes great pride in making the children feel safe and loved. After the death of Grelod, Michel took the position as orphanage leader.",
+        "placement": "vertical"
     },
     "fultheim": {
-
+        "link": "https://en.uesp.net/wiki/Skyrim:Fultheim_the_Fearless",
+        "img": "/images/previews/preview-fultheim-unmasked.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-npc-Fultheim_the_Fearless.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Fultheim the Fearless** was one of the three hostages found in the Abandoned Shack south of Solitude. He was a Nord mercenary who worked out of Skyrim as a sellsword. The murderer behind his death is unknown and the time of which he died is uncertain.",
+        "placement": "vertical"
     },
     "alea-quintos": {
-
+        "link": "https://en.uesp.net/wiki/Skyrim:Alea_Quintus",
+        "img": "/images/previews/preview-alea-unmasked.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-npc-Alea_Quintus.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Alea Quintus**, a Nord, was one of the three people that were found at the Abandoned Shack south of Solitude. She was the mother of six children. Not much else is known about her or her family.",
+        "placement": "vertical"
     },
     "vasha": {
-
+        "link": "https://en.uesp.net/wiki/Skyrim:Vasha",
+        "img": "/images/previews/preview-vasha-unmasked.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-npc-Vasha_Unmasked.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Vasha**, a Khajiit, was one of the three hostages found at the Abandoned Shack south of Solitude. You first encounter him in the Abandoned Shack. To others he is known as \"Obtainer of goods, taker of lives, and defiler of daughters.\" He is heavily thought to be a merchant, soldier, and womanizer, or a thief, murderer, and rapist.",
+        "placement": "vertical"
     },
     "narfi": {
-
+        "link": "https://en.uesp.net/wiki/Skyrim:Narfi",
+        "img": "/images/previews/preview-narfi-the-beggar.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-npc-Narfi.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Narfi** was a Nord beggar who lived in Ivarstead. Up until a year ago, he lived together with his sister, Reyda, in the broken down home of his parents. He was later killed by the Dark Brotherhood. It is unknown for what reasons he was killed, however.",
+        "placement": "vertical"
     },
     "beitild": {
-
+        "link": "https://en.uesp.net/wiki/Skyrim:Beitild",
+        "img": "/images/previews/preview-beitild.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-npc-Beitild.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Beitild** was a Nord miner and owner of Iron-Breaker Mine in Dawnstar. She was married to Leigelf, owner of Quicksilver Mine, though their feud caused them to live in separate houses. She was killed by the Dark Brotherhood, and it is theorized to be her husband who made the deal with them to make it happen. However, it has not been confirmed.",
+        "placement": "vertical"
     },
     "ennodius-papius": {
-
+        "link": "https://en.uesp.net/wiki/Skyrim:Ennodius_Papius",
+        "img": "/images/previews/preview-ennodius-papius.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-npc-Ennodius_Papius.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Ennodius Papius**, an Imperial, was a former lumberjack who then lived an isolated existence in a small camp a short distance up the hill from his old workplace, Anga's Mill.",
+        "placement": "vertical"
     },
     "gaius-maro": {
-
+        "link": "https://en.uesp.net/wiki/Skyrim:Gaius_Maro",
+        "img": "/images/previews/preview-gaius-maro.png",
+        "imageSource": "https://skyrim.fandom.com/wiki/Gaius_Maro?file=GaiusMaro.png",
+        "summary": "**Gaius Maro** was an Imperial warrior, an officer of the Penitus Oculatus and the son of Commander Maro. He was appointed by his father to \"personally verify the security of every city in the province\" in advance of the Emperor's visit to Skyrim. He was assassinated by the Dark Brotherhood in a ploy to disrupt the Penitus Oculatus's efforts to protect the Emperor.",
+        "placement": "vertical"
     },
     "commander-maro": {
-
+        "link": "https://en.uesp.net/wiki/Skyrim:Commander_Maro",
+        "img": "/images/previews/preview-commander-maro.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-npc-Commander_Maro.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Commander Maro** was an Imperial warrior and the leader of the Penitus Oculatus stationed in Skyrim, responsible for the Emperor's security on his visit. His son, Gaius Maro, is also a Penitus Oculatus officer. Commander Maro and his agents of the Penitus Oculatus destroyed the majority of the Dark Brotherhood in retaliation for his son's death, attacking the Dark Brotherhood's sanctuary and killing several members.",
+        "placement": "vertical"
     },
-
+    "the-gourmet": {
+        "link": "https://en.uesp.net/wiki/Lore:Balagog_gro-Nolob",
+        "img": "/images/previews/preview-the-gourmet-drawn.png",
+        "imageSource": "https://en.uesp.net/wiki/File:CT-npc-Balagog_gro-Nolob_02.png",
+        "summary": "The **Gourmet**, was a mysterious Orcish culinary genius, known for concealing his true identity. His origins, race, and gender remained unknown to the general populace, including his devoted fans, many of whom speculated about his race. One example of speculation was that he might be a Bosmer due to his extensive knowledge of woodland herbs. He authored Uncommon Taste, a widely acclaimed cookbook across Tamriel. As of 4E 201, this culinary masterpiece has become quite a phenomenon. He was a wealthy individual known to indulge in high-quality wine.",
+        "placement": "vertical"
+    },
+    "anton-virane": {
+        "link": "https://en.uesp.net/wiki/Skyrim:Anton_Virane",
+        "img": "/images/previews/preview-anton-virane.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-npc-Anton_Virane.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Anton Virane** was a Breton citizen living in Markarth. He was born in Daggerfall in High Rock, which is where he learned to cook. He was a master chef working in Understone Keep with his two assistants Rondach and Voada, although he considers them both to be worthless. He is often assumed to be a native of the Reach, an accusation which he finds offensive. He was also allegedly a close friend of The Gourmet.",
+        "placement": "vertical"
+    },
+    "amaund-motierre": {
+        "link": "https://en.uesp.net/wiki/Lore:Amaund_Motierre",
+        "img": "/images/previews/preview-amaund-motierre.jpg",
+        "imageSource": "https://en.uesp.net/wiki/File:SR-npc-Amaund_Motierre.jpg",
+        "imageLicense": "by-sa",
+        "summary": "**Amaund Motierre** was a member of the Motierre family, a very old and powerful Breton family firmly established in Cyrodiil. The family used its influence to secure ties to the Elder Council. He took part in the conspiracy to assassinate Emperor Titus Mede II. He met his death in 4E 201 by the hand of Dranleic Haligdrake, which is evidenced by the note left by him on Motierre's body.",
+        "placement": "vertical"
+    },
 
 
     "black-sacrament-ritual": {
-
+        "link": "https://en.uesp.net/wiki/Lore:Night_Mother#The_Black_Sacrament",
+        "summary": "The **Black Sacrament**, also known as the **Night Mother Ritual**, is a ritual used to contact the Dark Brotherhood. The person performing it builds an effigy of the intended victim from real body parts, places it within a circle of candles, and stabs it repeatedly with a dagger rubbed with Nightshade petals while praying to the Night Mother. The Night Mother then reveals the client's location to the Listener of the Black Hand, who passes it on to the Speakers. An assassin is sent to meet the client and, in exchange for payment, carry out the killing.",
+        "placement": "vertical"
     },
 
     
@@ -800,6 +963,10 @@
     },
     "harbinger": {
         "summary": "A **Harbinger** is the chief councilor and arbitrator, after Ysgramor, the \"the harbinger of us all\" and is the only real recognized leader of the Companions. Each new Harbinger is chosen by the last.",
+        "placement": "vertical"
+    },
+    "priest-of-arkay": {
+        "summary": "A **priest of Arkay** (or priestess) is a member of the clergy who serves Arkay, the Aedric god of birth and death. In Skyrim, they tend the Halls of the Dead and perform burial rites and funerals for the dead.",
         "placement": "vertical"
     },
     
